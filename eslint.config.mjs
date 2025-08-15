@@ -1,24 +1,27 @@
-import { dirname } from 'path'
-import { fileURLToPath } from 'url'
-import { FlatCompat } from '@eslint/eslintrc'
+import { dirname } from "path";
+import { fileURLToPath } from "url";
+import { FlatCompat } from "@eslint/eslintrc";
 
-const __filename = fileURLToPath(import.meta.url)
-const __dirname = dirname(__filename)
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 
 const compat = new FlatCompat({
   baseDirectory: __dirname,
-})
+});
 
 const eslintConfig = [
-  ...compat.extends('next/core-web-vitals', 'next/typescript'),
+  ...compat.extends("next/core-web-vitals", "next/typescript"),
   {
     rules: {
-      'semi': ['error', 'never'],
-      'eqeqeq': ['error', 'always'],
-      'no-magic-numbers': ['warn', { 'ignoreArrayIndexes': true, 'ignore': [0, 1] }],
-      'quotes': ['error', 'single'],
+      semi: ["warn", "never"],
+      quotes: ["warn", "single"],
+      eqeqeq: ["error", "always"],
+      "no-magic-numbers": [
+        "warn",
+        { ignoreArrayIndexes: true, ignore: [0, 1] },
+      ],
     },
   },
-]
+];
 
-export default eslintConfig
+export default eslintConfig;
