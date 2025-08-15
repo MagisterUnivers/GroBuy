@@ -1,56 +1,41 @@
-# Welcome to My App - RemindYourself Task Manager
+# Welcome to My App - GroBuy Product Manager
 
-**Frontend:** `my-next-app` (Next.js)  
-**Backend:** `my-nest-testing` (Firebase + Firestore)  
+**Frontend:** `@root` (Next.js)
 
 ---
 
 ## 📋 Overview
 
-This is a simple Task Manager application built using Next.js and Firebase. The app allows users to create, update, and delete boards and tasks, providing a streamlined task management experience.
+This is a simple Product Manager application built using Next.js. The app allows users to create, update, and delete products, providing a streamlined product management experience.
 
 ---
 
 ## 🚀 Project Setup
 
 ### Step 1: Frontend Setup (Next.js)
+
 Navigate to the frontend directory:
 
 ```bash
-cd my-next-app
 npm install
 ```
 
-1. Set up environment variables by creating a .env.local file:
-
-```bash
-  NEXT_PUBLIC_FIREBASE_API_KEY=AIzaSyBX1-ExN_q_9qWAMBCUkFLmnYfuh
-  NEXT_PUBLICK_FIREBASE_AUTH_DOMAIN=remindyourself-14.firebaseapp.com
-  NEXT_PUBLIC_FIREBASE_PROJECT_ID=remindyourself-1
-  NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=remindyourself-14841.firebasestorag
-  NEXT_PUBLIC_FIREBASE_MESSAGE_SENDER_ID=2754273
-  NEXT_PUBLIC_FIREBASE_APP_ID=1:275427312971:web:0b49234a53118b4c7
-```
-
-2. Build and start the frontend server:
+1. Build and start the frontend server:
 
 ```bash
 npm run build && npm run start
 ```
 
-3. The frontend server will now be available at http://127.0.0.1:80.
+2. The frontend server will now be available at http://localhost:3000.
 
 ## Routes
 
-- /login
-- /register
-- /to-do
-- /to-do/:id
+- none (single route page)
 
 ### Application Flow
 
-- User List: View all created tasks.
-- User List: Modify / Delete created tasks.
+- User Products List: View all created products.
+- User Products List: Modify / Delete created products.
 
 # Frontend (Next.js)
 
